@@ -1,0 +1,21 @@
+{
+    "name": "avengers-candy-crush",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "serve": "vite preview"
+    },
+    "dependencies": {
+        "vue": "^3.5.22",
+        "vuetify": "^3.10.7"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^6.0.1",
+        "pug-plain-loader": "^1.1.0",
+        "sass": "^1.93.2",
+        "typescript": "^5.9.3",
+        "vite": "^7.1.12"
+    }
+}
